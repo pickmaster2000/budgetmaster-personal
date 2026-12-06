@@ -1,0 +1,1 @@
+window.BUDGET_CONFIG={url:"https://enmndictluzygklwowtq.supabase.co",key:"sb_publishable_UCdbzNiwQTPSnWvyY4-r4A_rzS25MIm"};
